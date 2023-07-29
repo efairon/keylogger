@@ -1,4 +1,4 @@
-package keylogger
+package github.com/efairon/keylogger
 
 import (
 	"bytes"
